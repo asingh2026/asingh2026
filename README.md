@@ -12,8 +12,8 @@ I'm passionate about low-level software, embedded systems, and scientific comput
 - Developed C++ physics simulations using Geant4 and ROOT to model particle interactions and radiation scattering for research analysis.
 - Formatted data pipelines in Python to process high-volume simulation results and generate statistical distributions used in published literature.
 - **Research & Citations:**
-  - [Published Paper / Zenodo Record](https://zenodo.org/records/21498271)
-  - Additional contributions referenced in academic literature on resume 
+  - [PSTL: Investigating Particle Scattering in TPMS Lattices (APS Northwest, June 2026)](https://zenodo.org/records/21498271)
+  - [Quantifying Non-Gaussian Scattering Tails in Micro-Heterogeneous Phantoms (APS Northwest, June 2026)](https://zenodo.org/records/21498094)e 
 
 ### Text-to-SQL & Mobility Backend (Python / SQL / NLP)
 * Engineered a Text-to-SQL interface utilizing NLP models to enable natural language querying across relational databases.
